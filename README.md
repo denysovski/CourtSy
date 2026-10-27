@@ -164,21 +164,6 @@ Vypíše skóre výkonu, přístupnosti, Best Practices a SEO pro tři stránky
 (úvodní, přehled členství, detail kurtu). S parametrem
 `npm run audit -- --save` uloží HTML reporty do `docs/lighthouse/`.
 
-## Další příkazy
-
-Ke spuštění aplikace ani testů nejsou potřeba. Jde jen o doplňkové
-informace pro případ, že by se hodily.
-
-```bash
-npm run check:routes      # rychlá kontrola všech stránek ve skutečném prohlížeči (potřebuje běžící npm run dev)
-npm run images:responsive # vygeneruje WebP varianty fotografií
-npm run images:optimize   # znovu zkomprimuje fotografie v public/img
-npm run images:ingest     # zpracuje nové fotografie ze složky assets/source
-```
-
-Příkazy `images:` pracují s originály fotografií, které v repozitáři nejsou
-(web používá jen hotové zmenšené soubory v `public/img`).
-
 ## Požadavky
 
 Jak projekt splňuje jednotlivé body zadání a kde to lze ověřit.
