@@ -16,7 +16,7 @@ function EventCard({ e, big }) {
     >
       <Img src={e.img} alt={describe(e.img)} sizes={big ? '(max-width: 900px) 100vw, 60vw' : '(max-width: 900px) 100vw, 30vw'} />
       <div className="ev-scrim" />
-      <span className="ev-tag">{e.tag}</span>
+      <span className="ev-tag">{e.category}</span>
       <div className="ev-body">
         <div className="ev-text">
           <h3>{e.title}</h3>
