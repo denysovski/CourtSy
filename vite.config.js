@@ -5,7 +5,7 @@ import path from 'node:path'
 
 const base = process.env.BASE_PATH || '/'
 
-/* GitHub Pages serves static files only: a request for /ModernityRay/events
+/* GitHub Pages serves static files only: a request for /CourtSy/events
    finds no such file and returns its 404 page. Pages serves 404.html for
    exactly those misses, so shipping a byte-for-byte copy of index.html as
    404.html makes every deep link boot the app, which then routes the URL

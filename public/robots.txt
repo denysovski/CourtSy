@@ -12,4 +12,4 @@ Disallow: /account
 
 # Generated at build time from the slugs in src/data — see the sitemap
 # plugin in vite.config.js.
-Sitemap: https://denysovski.github.io/ModernityRay/sitemap.xml
+Sitemap: https://denysovski.github.io/CourtSy/sitemap.xml

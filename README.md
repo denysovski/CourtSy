@@ -1,4 +1,4 @@
-# CourtSy (ModernityRay)
+# CourtSy
 
 Semestrální práce pro předmět **KTWA2** · Daniel Svoboda
 
@@ -65,10 +65,10 @@ už jen krok 5.
 2. **Stáhněte projekt.** Buď na GitHubu *Code → Download ZIP* a rozbalte,
    nebo v terminálu:
    ```bash
-   git clone https://github.com/denysovski/ModernityRay.git
+   git clone https://github.com/denysovski/CourtSy.git
    ```
 3. **Otevřete složku ve VS Code:** *File → Open Folder…* a vyberte složku
-   `ModernityRay`.
+   `CourtSy`.
 4. **Otevřete terminál** (*Terminal → New Terminal*, nebo `Ctrl` + `` ` ``)
    a nainstalujte závislosti. Trvá to zhruba minutu a vytvoří se složka
    `node_modules`:
@@ -351,7 +351,7 @@ Jak se to ověřilo:
 
 Po každém pushi do větve `main` spustí GitHub Actions testy, sestaví build
 a publikuje ho na GitHub Pages (při neúspěšném testu se nenasadí). Aplikace
-běží v podsložce `/ModernityRay/`, proto build nastavuje `BASE_PATH`
+běží v podsložce `/CourtSy/`, proto build nastavuje `BASE_PATH`
 a vytváří `404.html`, díky kterému fungují i přímé odkazy na podstránky.
 
 ## Navigace

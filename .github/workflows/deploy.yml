@@ -70,9 +70,10 @@ jobs:
 
       - name: Build site
         env:
-          # Pages serves the app from /ModernityRay/; Vite puts this in
+          # Pages serves the app from /<repository name>/, taken from GitHub so
+          # that renaming the repository never breaks the site; Vite puts this in
           # import.meta.env.BASE_URL and the router uses it as its basename.
-          BASE_PATH: /ModernityRay/
+          BASE_PATH: /${{ github.event.repository.name }}/
         run: npm run build
 
       - name: Configure Pages

@@ -4,7 +4,7 @@
  * links from here, so a path is written once. Builders take a slug and return
  * the full path; constants are plain strings.
  *
- * Paths are app-relative. The /ModernityRay/ prefix GitHub Pages needs is
+ * Paths are app-relative. The /CourtSy/ prefix GitHub Pages needs is
  * handled once by the router's basename in main.jsx — never add it here.
  */
 

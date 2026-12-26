@@ -19,7 +19,7 @@ import manifest from '../../data/image-manifest.json'
 
 const BASE = import.meta.env.BASE_URL
 
-/** '/ModernityRay/img/clay.jpg' -> 'clay' */
+/** '/CourtSy/img/clay.jpg' -> 'clay' */
 const nameOf = (src) => {
   if (typeof src !== 'string') return null
   const file = src.split('/').pop() || ''

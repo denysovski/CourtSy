@@ -14,7 +14,7 @@
  *
  * It also works against the deployed site, where GitHub Pages answers deep
  * links with 404.html:
- *   node scripts/check-routes.mjs https://denysovski.github.io/ModernityRay
+ *   node scripts/check-routes.mjs https://denysovski.github.io/CourtSy
  */
 import { chromium } from '@playwright/test'
 import fs from 'node:fs'
