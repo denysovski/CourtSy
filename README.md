@@ -37,7 +37,7 @@ simulovaná, nikam se nic neodesílá.
 
 ## Živá verze
 
-[denysovski.github.io/ModernityRay](https://denysovski.github.io/ModernityRay/)
+[denysovski.github.io/CourtSy](https://denysovski.github.io/CourtSy/)
 
 ![Úvodní stránka aplikace CourtSy](docs/screenshot-home.jpg)
 
