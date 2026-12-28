@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
 import PageHeader from '../components/layout/PageHeader'
-import { Icon, Img, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Icon, Img, SmartLink, useSeo } from '../components/ui'
 import { COURTS, describe } from '../data'
 import { useStore } from '../context/StoreContext'
 import { paths } from '../routes'
@@ -85,7 +85,7 @@ export default function Courts() {
                       <h2>{court.name}</h2>
                       <span className="court-card-tagline">{court.tagline}</span>
                     </div>
-                    <span className="court-card-go"><Icon.arrowUR /></span>
+                    <Arrow className="court-card-go" />
                   </div>
                 </SmartLink>
                 <div className="court-card-foot">

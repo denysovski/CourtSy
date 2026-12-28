@@ -152,7 +152,6 @@
   transition: transform 0.4s var(--ease), box-shadow 0.4s;
 }
 .mb-field:hover {
-  transform: translateY(-5px);
   box-shadow: 0 30px 50px -40px rgba(10, 10, 10, 0.4);
 }
 .mb-field img {
@@ -163,21 +162,8 @@
 .mb-field-go {
   position: absolute;
   top: 12px;
-  left: 12px;
+  right: 12px;
   z-index: 2;
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: rgba(255, 255, 255, 0.92);
-  color: var(--ink);
-  backdrop-filter: blur(6px);
-  transition: transform 0.35s var(--ease), background 0.3s, color 0.3s;
-}
-.mb-field:hover .mb-field-go {
-  transform: translate(4px, -4px);
-  background: var(--lime);
 }
 .mb-field-label {
   position: absolute;
@@ -191,8 +177,30 @@
   font-weight: 700;
 }
 @media (max-width: 900px) {
+  /* 50px more than the desktop gutter, so the price card, the heading and the
+     tailored card read as three things rather than one stack */
   .mb-grid {
     grid-template-columns: 1fr;
+    gap: 76px;
+  }
+}
+/* two pictures to a line, the third under the first */
+@media (max-width: 760px) {
+  .mb-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .mb-field {
+    aspect-ratio: 1 / 1;
+  }
+  .mb-field-label {
+    left: 10px;
+    bottom: 10px;
+  }
+  .mb-field-go {
+    top: 10px;
+    right: 10px;
   }
 }
 @media (max-width: 560px) {
@@ -270,5 +278,10 @@
   .mb-custom-btn {
     width: 100%;
     justify-content: center;
+  }
+}
+@media (max-width: 900px) {
+  .mb-custom {
+    margin-top: 72px;
   }
 }

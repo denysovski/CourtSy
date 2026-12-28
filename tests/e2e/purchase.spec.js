@@ -27,7 +27,7 @@ test('a member can join, book a court and see the order afterwards', async ({ pa
   // ── add a court session from another view ────────────────────────────────
   await page.goto('/courts/the-lawns')
   await page
-    .locator('.court-session', { hasText: 'The Lawns · 60 min' })
+    .locator('.court-session', { hasText: 'The Lawns, 60 min' })
     .getByRole('button', { name: 'Add' })
     .click()
 
@@ -122,7 +122,7 @@ test('a member can join, book a court and see the order afterwards', async ({ pa
   await page.getByRole('tab', { name: /orders/i }).click()
   await expect(page.locator('.acc-order')).toHaveCount(1)
   await expect(page.locator('.acc-order')).toContainText('Resident')
-  await expect(page.locator('.acc-order')).toContainText('The Lawns · 60 min')
+  await expect(page.locator('.acc-order')).toContainText('The Lawns, 60 min')
   await expect(page.locator('.acc-order')).toContainText('$258.81')
 
   // the full card number was never written to storage

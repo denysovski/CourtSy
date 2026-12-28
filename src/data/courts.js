@@ -76,8 +76,8 @@ export const COURTS = [
       { label: 'Resurfaced', value: 'Every spring' },
     ],
     sessions: [
-      { id: 'court-centre-60', name: 'Centre Court · 60 min', meta: 'Single court hire', price: 70 },
-      { id: 'court-centre-coach', name: 'Centre Court · coached hour', meta: 'With a certified pro', price: 120 },
+      { id: 'court-centre-60', name: 'Centre Court, 60 min', meta: 'Single court hire', price: 70 },
+      { id: 'court-centre-coach', name: 'Centre Court, coached hour', meta: 'With a certified pro', price: 120 },
     ],
   },
   {
@@ -125,8 +125,8 @@ export const COURTS = [
       { label: 'Ball machine', value: 'Courts 4–6' },
     ],
     sessions: [
-      { id: 'court-lawns-60', name: 'The Lawns · 60 min', meta: 'Single court hire', price: 38 },
-      { id: 'court-lawns-doubles', name: 'The Lawns · doubles block', meta: '2 hours, two courts', price: 120 },
+      { id: 'court-lawns-60', name: 'The Lawns, 60 min', meta: 'Single court hire', price: 38 },
+      { id: 'court-lawns-doubles', name: 'The Lawns, doubles block', meta: '2 hours, two courts', price: 120 },
     ],
   },
   {
@@ -174,8 +174,8 @@ export const COURTS = [
       { label: 'Practice', value: 'Range, short game, launch bay' },
     ],
     sessions: [
-      { id: 'golf-round', name: 'Golf · 18-hole tee time', meta: 'Round of eighteen', price: 95 },
-      { id: 'golf-lesson', name: 'Golf · launch-monitor lesson', meta: '45 min with the golf team', price: 85 },
+      { id: 'golf-round', name: 'Golf, 18-hole tee time', meta: 'Round of eighteen', price: 95 },
+      { id: 'golf-lesson', name: 'Golf, launch-monitor lesson', meta: '45 min with the golf team', price: 85 },
     ],
   },
   {
@@ -224,8 +224,8 @@ export const COURTS = [
       { label: 'Coached sessions', value: '06:00 & 18:00 daily' },
     ],
     sessions: [
-      { id: 'pavilion-session', name: 'Pavilion · coached conditioning', meta: '50 min group session', price: 32 },
-      { id: 'pavilion-recovery', name: 'Pavilion · recovery & massage', meta: '60 min treatment', price: 110 },
+      { id: 'pavilion-session', name: 'Pavilion, coached conditioning', meta: '50 min group session', price: 32 },
+      { id: 'pavilion-recovery', name: 'Pavilion, recovery & massage', meta: '60 min treatment', price: 110 },
     ],
   },
   {
@@ -274,8 +274,8 @@ export const COURTS = [
       { label: 'Roof', value: 'Retractable' },
     ],
     sessions: [
-      { id: 'pool-lane', name: 'Pool · lane hire', meta: '45 min, one lane', price: 24 },
-      { id: 'pool-stroke', name: 'Pool · stroke clinic', meta: '60 min with the swim coach', price: 46 },
+      { id: 'pool-lane', name: 'Pool, lane hire', meta: '45 min, one lane', price: 24 },
+      { id: 'pool-stroke', name: 'Pool, stroke clinic', meta: '60 min with the swim coach', price: 46 },
     ],
   },
 ]

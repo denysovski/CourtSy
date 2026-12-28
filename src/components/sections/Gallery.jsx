@@ -1,6 +1,6 @@
 import { useRef } from 'react'
 import { motion, useScroll, useTransform, useSpring } from 'framer-motion'
-import { Reveal, Icon, Img, MotionLink } from '../ui'
+import { Arrow, Reveal, Img, MotionLink } from '../ui'
 import { local, describe } from '../../data/images'
 import { paths } from '../../routes'
 
@@ -49,8 +49,6 @@ export default function Gallery() {
             href={s.href}
             className="gshot"
             key={s.label}
-            whileHover={{ y: -8 }}
-            transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
           >
             <Img
               src={s.img}
@@ -59,7 +57,7 @@ export default function Gallery() {
               sizes="(max-width: 700px) 70vw, (max-width: 1400px) 42vw, 590px"
             />
             <span className="gshot-scrim" />
-            <span className="gshot-go"><Icon.arrowUR /></span>
+            <Arrow className="gshot-go" />
             <div className="gshot-text">
               <strong>{s.label}</strong>
               <span>{s.meta}</span>

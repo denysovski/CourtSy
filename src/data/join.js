@@ -234,10 +234,10 @@ export const JOIN_ASK_MEDIA = {
   label: 'Becoming a member',
   title: 'What you are actually signing.',
   points: [
-    'No joining fee, on any of the five tiers',
-    'One month’s notice, in writing or in person',
-    'Coaching and recovery included, never an add-on',
-    'A tour first, if you would rather see it than read it',
+    'No joining fee on any tier',
+    'One month’s notice',
+    'Coaching and recovery included',
+    'A tour first, if you like',
   ],
 }
 

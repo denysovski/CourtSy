@@ -1,30 +1,6 @@
 /* Inline icon set — stroke/fill follow currentColor, so icons take the
    colour of whatever they sit inside. */
 export const Icon = {
-  arrow: (p) => (
-    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" {...p}>
-      <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="1.7"
-        strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  ),
-  arrowUR: (p) => (
-    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" {...p}>
-      <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" strokeWidth="1.7"
-        strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  ),
-  left: (p) => (
-    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" {...p}>
-      <path d="M19 12H5M11 18l-6-6 6-6" stroke="currentColor" strokeWidth="1.7"
-        strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  ),
-  right: (p) => (
-    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" {...p}>
-      <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="1.7"
-        strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  ),
   search: (p) => (
     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" {...p}>
       <circle cx="11" cy="11" r="7" stroke="currentColor" strokeWidth="1.7" />

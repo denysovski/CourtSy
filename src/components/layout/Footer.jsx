@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Icon, SmartLink, Stagger, upItem } from '../ui'
+import { Arrow, SmartLink, Stagger, upItem } from '../ui'
 import { FOOTER, LEGAL_LINKS } from '../../data'
 import { paths } from '../../routes'
 
@@ -24,7 +24,7 @@ export default function Footer() {
               A private members&rsquo; sport club. Start today, play forever.
             </p>
             <SmartLink href={paths.membership('resident')} className="btn btn-member footer-join">
-              Become a member <span className="btn-bubble"><Icon.arrow /></span>
+              Become a member <Arrow />
             </SmartLink>
           </motion.div>
 

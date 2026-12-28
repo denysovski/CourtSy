@@ -100,20 +100,7 @@
   letter-spacing: 0;
 }
 .prg-row-go {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  border: 1px solid var(--line-2);
-  color: var(--ink);
   justify-self: end;
-  transition: background 0.3s, color 0.3s, border-color 0.3s, transform 0.35s var(--ease);
-}
-.prg-row-link:hover .prg-row-go {
-  background: var(--lime);
-  border-color: var(--lime);
-  transform: rotate(45deg);
 }
 /* the photograph, revealed from the right behind the row */
 .prg-row-img {
@@ -144,23 +131,50 @@
     display: none;
   }
 }
+/* On a phone the row becomes a card that uses its full width: number, title
+   and arrow on the first line, the description under all three from the left
+   edge, then the discipline on the left and the price on the right, under
+   the arrow. */
 @media (max-width: 860px) {
-  .prg-row-link {
-    grid-template-columns: 40px minmax(0, 1fr) auto;
-    row-gap: 10px;
+  .prg-row-link,
+  .prg-row-link:hover {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 16px 14px;
+    padding: 32px 0;
+    background: none;
+  }
+  .prg-row-main {
+    display: contents;
+  }
+  .prg-row-n {
+    grid-area: 1 / 1;
+    font-size: 17px;
+    letter-spacing: 0;
+  }
+  .prg-row-title {
+    grid-area: 1 / 2 / auto / -1;
+    padding-right: 48px;
+  }
+  .prg-row-go {
+    grid-area: 1 / 3;
+  }
+  .prg-row-desc {
+    grid-area: 2 / 1 / auto / -1;
+    max-width: none;
+    font-size: 15.5px;
+    line-height: 1.55;
   }
   .prg-row-meta {
-    grid-column: 2 / -1;
+    grid-area: 3 / 1 / auto / 3;
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: center;
   }
   .prg-row-price {
-    grid-column: 2 / 3;
-    text-align: left;
-  }
-  .prg-row-go {
-    grid-row: 1 / 2;
-    grid-column: 3 / 4;
+    grid-area: 3 / 3;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 5px;
   }
 }
 
@@ -666,14 +680,6 @@
   gap: 6px;
   color: var(--green);
 }
-.prgd-rail-venue svg {
-  width: 13px;
-  height: 13px;
-  transition: transform 0.3s var(--ease);
-}
-.prgd-rail-venue:hover svg {
-  transform: translate(2px, -2px);
-}
 
 .prgd-read {
   display: flex;
@@ -821,7 +827,7 @@
 }
 .prgd-coach-row {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
   gap: clamp(20px, 2.6vw, 32px);
 }
 /* Outlined, not filled: the section already sits on paper, so a panel
@@ -953,18 +959,6 @@
   position: absolute;
   right: 18px;
   top: 18px;
-  width: 20px;
-  height: 20px;
-  padding: 9px;
-  box-sizing: content-box;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.92);
-  color: var(--ink);
-  transition: background 0.3s, transform 0.35s var(--ease);
-}
-.prgd-next-card:hover .prgd-next-go {
-  background: var(--lime);
-  transform: rotate(45deg);
 }
 
 /* ---------------- SHOP ---------------- */
@@ -1172,15 +1166,6 @@
   position: absolute;
   right: 24px;
   top: 24px;
-  width: 20px;
-  height: 20px;
-  opacity: 0.4;
-  transition: opacity 0.3s, transform 0.35s var(--ease);
-}
-.shop-cross-card:hover .shop-cross-go {
-  opacity: 1;
-  transform: translate(3px, -3px);
-  color: var(--green);
 }
 
 /* ---------------- DINING ---------------- */

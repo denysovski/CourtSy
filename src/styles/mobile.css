@@ -1,0 +1,79 @@
+/* Phones, across every view. Comes last because it sets the rhythm the
+   section files are too local to agree on. */
+
+/* Entrance animations slide in from the side, and before they run they stick
+   out past the edge of a narrow screen, which let the page be dragged
+   sideways. `clip` rather than `hidden`, so sticky columns keep working. */
+main {
+  overflow-x: clip;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --pad: 20px;
+  }
+
+  /* ---- air between sections ---- */
+  .section,
+  .jn-steps-wrap,
+  .st-terms {
+    padding-block: 112px;
+  }
+  .pg-head {
+    padding-bottom: 64px;
+  }
+  .pg-section {
+    padding-top: 48px;
+    padding-bottom: 168px;
+  }
+  .pg-section-tight {
+    padding-bottom: 88px;
+  }
+
+  /* ---- the name first, its starred label under it ---- */
+  :has(> .micro + :is(h1, h2, h3)) {
+    display: flex;
+    flex-direction: column;
+  }
+  :has(> .micro + :is(h1, h2, h3)) > * {
+    order: 2;
+  }
+  :has(> .micro + :is(h1, h2, h3)) > .micro {
+    order: 1;
+  }
+  .micro + :is(h1, h2, h3) {
+    order: 0;
+  }
+
+  /* heads that are plain blocks elsewhere have no gap of their own */
+  .endless-copy > .micro,
+  .plans-head .micro,
+  .dine-hero-inner .micro {
+    margin: 10px 0 14px;
+  }
+  .dine-hero-inner .dine-lede {
+    margin-top: 8px;
+  }
+
+  /* ---- questions ---- */
+  .jn-ask-grid {
+    gap: 56px;
+  }
+
+  /* ---- checkout: the four steps share one line ---- */
+  .ck-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    margin-bottom: 40px;
+  }
+  .ck-steps li {
+    padding: 0;
+  }
+  .ck-step-btn {
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    font-size: 12.5px;
+  }
+}

@@ -90,24 +90,6 @@
   font-weight: 500;
   opacity: 1;
 }
-.ecard-go {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  opacity: 0;
-  transform: translate(-4px, 4px);
-  transition: all 0.3s var(--ease);
-}
-.ecard:hover .ecard-go {
-  opacity: 1;
-  transform: translate(0, 0);
-  color: var(--green);
-}
 @media (max-width: 640px) {
   .endless-cards {
     flex-direction: column;

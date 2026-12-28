@@ -1,6 +1,6 @@
 import { useParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { CoachSocials, Icon, Img, SmartLink, useSeo } from '../components/ui'
+import { Arrow, CoachSocials, Icon, Img, SmartLink, useSeo } from '../components/ui'
 import { PROGRAMMES, programmeBySlug, coachById, courtBySlug, describe } from '../data'
 import { useStore } from '../context/StoreContext'
 import { paths } from '../routes'
@@ -102,7 +102,7 @@ export default function ProgrammeDetail() {
                 <span>per month</span>
               </div>
               <button type="button" className="btn btn-member prgd-rail-cta" onClick={enrol}>
-                Join this programme <span className="btn-bubble"><Icon.plus /></span>
+                Join this programme <span className="arr" aria-hidden="true"><Icon.plus /></span>
               </button>
               <span className="prgd-rail-note">
                 Billed monthly · leave at the end of any block
@@ -124,7 +124,7 @@ export default function ProgrammeDetail() {
                     <dt>Where</dt>
                     <dd>
                       <SmartLink href={paths.court(venue.slug)} className="prgd-rail-venue">
-                        {venue.name} <Icon.arrowUR />
+                        {venue.name} <Arrow />
                       </SmartLink>
                     </dd>
                   </div>
@@ -221,7 +221,7 @@ export default function ProgrammeDetail() {
             ))}
           </div>
           <SmartLink href={`${paths.programmes}#coaches`} className="btn btn-light prgd-coach-all">
-            Meet the whole coaching team <Icon.arrow />
+            Meet the whole coaching team <Arrow />
           </SmartLink>
         </div>
       </section>
@@ -241,7 +241,7 @@ export default function ProgrammeDetail() {
                   <strong>{p.title}</strong>
                   <span>{p.meta}</span>
                 </span>
-                <span className="prgd-next-go"><Icon.arrowUR /></span>
+                <Arrow className="prgd-next-go" />
               </SmartLink>
             ))}
           </div>

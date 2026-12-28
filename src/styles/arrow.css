@@ -1,0 +1,105 @@
+/* The one arrow (components/ui/Arrow).
+
+   Black badge, white arrow. Where the surface itself is dark the pair swaps.
+   Nothing here moves: no translate, rotate or scale, on hover or otherwise. */
+.arr {
+  --arr: 34px;
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: var(--arr);
+  height: var(--arr);
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  transition: background 0.25s, color 0.25s;
+}
+.arr svg {
+  display: block;
+  width: 50%;
+  height: 50%;
+}
+
+/* dark surfaces: white badge, black arrow */
+.btn-member:not(.ev-btn, .footer-join, .mb-cta) .arr,
+.btn-dark .arr,
+.prg-cta-actions .btn-light .arr,
+.jn-next-card .arr {
+  background: #fff;
+  color: var(--ink);
+}
+
+/* over a photograph: a hairline keeps the badge's edge on a black picture */
+.pcard-go,
+.ecell-go,
+.gshot-go,
+.mb-field-go,
+.prgd-next-go,
+.mega-court-go,
+.mega-jcard-go {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28);
+}
+
+/* corner of a small picture */
+.mb-field .arr {
+  --arr: 28px;
+}
+
+/* inside a line of text or a compact row */
+.pcard-link .arr,
+.ecell-link .arr,
+.ecell-fly .arr,
+.mega-row .arr,
+.prgd-rail-venue .arr,
+.detail-other .arr,
+.court-event .arr {
+  --arr: 26px;
+}
+.court-session .arr,
+.ev-small .ev-btn .arr {
+  --arr: 28px;
+}
+
+/* a button that ends in an arrow keeps the badge an even distance from its
+   edge, whatever its colour */
+.btn:has(> .arr) {
+  padding: 7px 8px 7px 22px;
+  gap: 14px;
+}
+
+/* The arrow stays put, so whatever carries one does not lift either. */
+.btn:hover,
+.btn-green:hover,
+.btn-light:hover,
+.btn-dark:hover,
+.jn-tier:hover,
+.jn-next-card:hover,
+.shop-cross-card:hover,
+.detail-other:hover,
+.detail-venue:hover,
+.gshot:hover,
+.ecell:hover .ecell-link,
+.court-event:hover,
+.court-card:hover {
+  transform: none;
+}
+
+/* carousel buttons are the badge itself */
+.arr-btn {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+.arr-btn .arr {
+  --arr: 46px;
+}
+.arr-btn .arr svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* rows whose text column is addressed as `> span` */
+.detail-venue > .arr {
+  display: inline-grid;
+  flex: none;
+}

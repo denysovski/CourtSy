@@ -1,6 +1,6 @@
 import { useParams } from 'react-router-dom'
 import PageHeader from '../components/layout/PageHeader'
-import { Icon, Showcase, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Icon, Showcase, SmartLink, useSeo } from '../components/ui'
 import { COURTS, courtBySlug, CALENDAR } from '../data'
 import { useStore } from '../context/StoreContext'
 import { formatDateRange, byDate } from '../lib/format'
@@ -74,7 +74,7 @@ export default function CourtDetail() {
                     </div>
                     <span className="court-session-price">{money(s.price)}</span>
                     <button type="button" className="btn btn-member" onClick={() => book(s)}>
-                      Add <span className="btn-bubble"><Icon.plus /></span>
+                      Add <span className="arr" aria-hidden="true"><Icon.plus /></span>
                     </button>
                   </div>
                 ))}
@@ -86,12 +86,12 @@ export default function CourtDetail() {
                   <div className="court-events">
                     {here.map((e) => (
                       <SmartLink className="court-event" href={paths.event(e.slug)} key={e.slug}>
-                        <span className="court-event-cat">{e.category}</span>
                         <span className="court-event-text">
+                          <span className="court-event-cat">{e.category}</span>
                           <strong>{e.title}</strong>
                           <span>{formatDateRange(e.start, e.end)}</span>
                         </span>
-                        <Icon.arrowUR className="court-event-go" />
+                        <Arrow className="court-event-go" />
                       </SmartLink>
                     ))}
                   </div>
@@ -118,7 +118,7 @@ export default function CourtDetail() {
                       <strong>{o.name}</strong>
                       <span>{o.surface}</span>
                     </span>
-                    <Icon.arrowUR className="detail-other-go" />
+                    <Arrow className="detail-other-go" />
                   </SmartLink>
                 ))}
               </div>

@@ -1,7 +1,7 @@
 import { useParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import PageHeader from '../components/layout/PageHeader'
-import { Icon, Img, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Img, SmartLink, useSeo } from '../components/ui'
 import { CALENDAR, courtBySlug, eventBySlug, describe } from '../data'
 import { useStore } from '../context/StoreContext'
 import { byDate, formatDate, formatDateRange, hasEnded } from '../lib/format'
@@ -69,11 +69,11 @@ export default function EventDetail() {
               <span className="detail-buy-closed">This date has passed.</span>
             ) : free ? (
               <SmartLink href={paths.memberships} className="btn btn-member detail-buy-cta">
-                See memberships <span className="btn-bubble"><Icon.arrow /></span>
+                See memberships <Arrow />
               </SmartLink>
             ) : (
               <button type="button" className="btn btn-member detail-buy-cta" onClick={reserve}>
-                {event.cta} <span className="btn-bubble"><Icon.arrow /></span>
+                {event.cta} <Arrow />
               </button>
             )}
             <span className="detail-buy-note">
@@ -108,12 +108,12 @@ export default function EventDetail() {
               <div className="court-events">
                 {alsoOn.map((e) => (
                   <SmartLink className="court-event" href={paths.event(e.slug)} key={e.slug}>
-                    <span className="court-event-cat">{e.category}</span>
                     <span className="court-event-text">
+                      <span className="court-event-cat">{e.category}</span>
                       <strong>{e.title}</strong>
                       <span>{formatDateRange(e.start, e.end)}</span>
                     </span>
-                    <Icon.arrowUR className="court-event-go" />
+                    <Arrow className="court-event-go" />
                   </SmartLink>
                 ))}
                 <SmartLink className="btn btn-light detail-all" href={paths.events}>
@@ -158,7 +158,7 @@ export default function EventDetail() {
                       <strong>{venue.name}</strong>
                       <span>{venue.surface}</span>
                     </span>
-                    <Icon.arrowUR className="detail-other-go" />
+                    <Arrow className="detail-other-go" />
                   </SmartLink>
                 </>
               )}

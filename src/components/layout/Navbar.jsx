@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Icon, Img, MotionLink, SmartLink } from '../ui'
+import { Arrow, Icon, Img, MotionLink, SmartLink } from '../ui'
 import { MENU } from '../../data'
 import { paths } from '../../routes'
 import CartButton from '../commerce/CartButton'
@@ -29,7 +29,7 @@ function Rows({ items, onClose }) {
             <strong>{it.name}</strong>
             <span>{it.desc}</span>
           </div>
-          <Icon.arrow className="mega-row-go" />
+          <Arrow className="mega-row-go" />
         </MotionLink>
       ))}
     </div>
@@ -58,7 +58,7 @@ function MegaPanel({ entry, onClose }) {
               <strong>{it.name}</strong>
               <span>{it.desc}</span>
             </div>
-            <Icon.arrowUR className="mega-court-go" />
+            <Arrow className="mega-court-go" />
           </MotionLink>
         ))}
       </motion.div>
@@ -77,7 +77,7 @@ function MegaPanel({ entry, onClose }) {
             <strong>{entry.feature.title}</strong>
             <span className="btn btn-member mega-card-btn">
               {entry.feature.cta.label}
-              <span className="btn-bubble"><Icon.arrow /></span>
+              <Arrow />
             </span>
           </div>
         </SmartLink>
@@ -104,7 +104,7 @@ function MegaPanel({ entry, onClose }) {
             </div>
             <strong>{c.name}</strong>
             <span>{c.desc}</span>
-            <Icon.arrowUR className="mega-jcard-go" />
+            <Arrow className="mega-jcard-go" />
           </MotionLink>
         ))}
       </div>
@@ -215,7 +215,7 @@ export default function Navbar() {
         <div className="nav-right">
           <SmartLink href={paths.join} className="btn btn-member nav-cta hide-sm">
             Become a member
-            <span className="btn-bubble"><Icon.arrow /></span>
+            <Arrow />
           </SmartLink>
           <CartButton />
           <button
@@ -267,7 +267,7 @@ export default function Navbar() {
             )
           })}
           <SmartLink href={paths.join} className="btn btn-member nav-m-cta" onClick={() => setOpen(false)}>
-            Become a member <span className="btn-bubble"><Icon.arrow /></span>
+            Become a member <Arrow />
           </SmartLink>
         </div>
       </div>

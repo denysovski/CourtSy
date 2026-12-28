@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Icon, Img, MotionLink, Reveal, SmartLink } from '../ui'
+import { Arrow, Icon, Img, MotionLink, Reveal, SmartLink } from '../ui'
 import { EVENTS, describe } from '../../data'
 import { formatDateRange } from '../../lib/format'
 import { paths } from '../../routes'
@@ -23,7 +23,7 @@ function EventCard({ e, big }) {
           <span className="ev-meta">{formatDateRange(e.start, e.end)}</span>
         </div>
         <span className="btn btn-member ev-btn">
-          {e.cta} <span className="btn-bubble"><Icon.arrow /></span>
+          {e.cta} <Arrow />
         </span>
       </div>
     </MotionLink>
@@ -44,7 +44,7 @@ export default function Events() {
         </Reveal>
 
         <SmartLink href={paths.events} className="btn btn-light ev-all">
-          See the whole calendar <Icon.arrow />
+          See the whole calendar <Arrow />
         </SmartLink>
 
         <div className="ev-grid">

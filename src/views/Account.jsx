@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
 import PageHeader from '../components/layout/PageHeader'
 import Field from '../components/commerce/Field'
-import { ConfirmDialog, Icon, SmartLink, useSeo } from '../components/ui'
+import { Arrow, ConfirmDialog, Icon, SmartLink, useSeo } from '../components/ui'
 import { useStore } from '../context/StoreContext'
 import { validateEmail, validateName } from '../lib/validation'
 import { formatDate } from '../lib/format'
@@ -58,7 +58,8 @@ export default function Account() {
     title: 'Your Account',
     description: 'Your CourtSy profile, order history and preferences.',
     noindex: true,
-  })
+  })
+
   const [draft, setDraft] = useState({ name: user?.name || '', email: user?.email || '' })
   const [submitted, setSubmitted] = useState(false)
   const [saved, setSaved] = useState(false)
@@ -145,7 +146,7 @@ export default function Account() {
             transition={{ duration: 0.5, ease, delay: 0.14 }}
           >
             <SmartLink href={paths.memberships} className="btn btn-member">
-              Choose a membership <span className="btn-bubble"><Icon.arrow /></span>
+              Choose a membership <Arrow />
             </SmartLink>
             <SmartLink href={paths.events} className="btn btn-light">
               See what&rsquo;s on

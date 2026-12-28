@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useStore } from '../../context/StoreContext'
-import { Icon, SmartLink } from '../ui'
+import { Arrow, Icon, SmartLink } from '../ui'
 import { paths } from '../../routes'
 
 const ease = [0.22, 1, 0.36, 1]
@@ -122,7 +122,7 @@ export default function CartDrawer({ open, onClose, onCheckout }) {
                     <span>calculated at checkout</span>
                   </div>
                   <button className="btn btn-green cart-checkout" onClick={onCheckout}>
-                    Checkout <span className="btn-bubble"><Icon.arrow /></span>
+                    Checkout <Arrow />
                   </button>
                 </motion.footer>
               </>

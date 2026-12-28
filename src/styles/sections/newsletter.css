@@ -92,20 +92,6 @@
 .nl-subscribe:hover {
   background: #3f8f1f;
 }
-.nl-sub-bubble {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: var(--ink);
-  color: #fff;
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-}
-.nl-sub-bubble svg {
-  width: 18px;
-  height: 18px;
-}
 .nl-error {
   display: inline-flex;
   margin-top: 6px;

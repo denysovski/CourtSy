@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Icon, Reveal } from '../ui'
+import { Arrow, Icon, Reveal } from '../ui'
 import { validateEmail } from '../../lib/validation'
 
 /* The sign-up card.
@@ -60,7 +60,7 @@ export default function Newsletter({
                 />
               </div>
               <button type="submit" className="btn nl-subscribe">
-                Subscribe <span className="nl-sub-bubble"><Icon.arrow /></span>
+                Subscribe <Arrow />
               </button>
             </form>
 

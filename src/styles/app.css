@@ -41,3 +41,9 @@
 /* Training programmes, the club shop and the clubhouse kitchen — each with
    a layout of its own rather than a variation on the routed-view shell. */
 @import './pages.css';
+
+/* The arrow badge and the questions: shared pieces, so they come last and
+   nothing above restyles them. */
+@import './arrow.css';
+@import './faq.css';
+@import './mobile.css';

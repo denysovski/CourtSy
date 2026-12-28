@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
 import PageHeader from '../components/layout/PageHeader'
 import Newsletter from '../components/sections/Newsletter'
-import { Icon, Img, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Icon, Img, SmartLink, useSeo } from '../components/ui'
 import { CALENDAR, EVENT_CATEGORIES, courtBySlug } from '../data'
 import { useStore } from '../context/StoreContext'
 import { byDate, formatDateRange, hasEnded, monthKey, monthLabel } from '../lib/format'
@@ -197,7 +197,7 @@ export default function Events() {
                             onClick={() => reserve(event)}
                             disabled={past}
                           >
-                            {event.cta} <span className="btn-bubble"><Icon.arrow /></span>
+                            {event.cta} <Arrow />
                           </button>
                         )}
                       </div>

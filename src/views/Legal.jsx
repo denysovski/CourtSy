@@ -1,7 +1,7 @@
 import { useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import PageHeader from '../components/layout/PageHeader'
-import { Icon, SmartLink, useSeo } from '../components/ui'
+import { Arrow, SmartLink, useSeo } from '../components/ui'
 import { legalByPath, LEGAL_LINKS } from '../data'
 import { paths } from '../routes'
 import NotFound from './NotFound'
@@ -69,7 +69,7 @@ export default function Legal() {
             <div className="legal-more-links">
               {others.map((l) => (
                 <SmartLink href={l.href} key={l.href} className="btn btn-light">
-                  {l.label} <Icon.arrow />
+                  {l.label} <Arrow />
                 </SmartLink>
               ))}
             </div>

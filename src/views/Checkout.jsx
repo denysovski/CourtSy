@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import PageHeader from '../components/layout/PageHeader'
 import Field from '../components/commerce/Field'
-import { Icon, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Icon, SmartLink, useSeo } from '../components/ui'
 import { useStore } from '../context/StoreContext'
 import { TAX_RATE } from '../lib/store'
 import {
@@ -168,7 +168,7 @@ export default function Checkout() {
         <section className="pg-section section">
           <div className="shell ck-empty">
             <SmartLink href={paths.memberships} className="btn btn-member">
-              Browse memberships <span className="btn-bubble"><Icon.arrow /></span>
+              Browse memberships <Arrow />
             </SmartLink>
             <SmartLink href={paths.courts} className="btn btn-light">
               Book a court
@@ -227,7 +227,7 @@ export default function Checkout() {
               </motion.p>
               <motion.div className="ck-done-actions" variants={doneItem}>
                 <button type="button" className="btn btn-member" onClick={() => navigate(paths.account)}>
-                  See your orders <span className="btn-bubble"><Icon.arrow /></span>
+                  See your orders <Arrow />
                 </button>
                 <SmartLink href={paths.home} className="btn btn-light">
                   Back to the club
@@ -314,7 +314,7 @@ export default function Checkout() {
                       error={errors.password} show={showErrors}
                     />
                     <button className="btn btn-green ck-next" type="submit">
-                      Continue <span className="btn-bubble"><Icon.arrow /></span>
+                      Continue <Arrow />
                     </button>
                   </motion.form>
                 )}
@@ -351,7 +351,7 @@ export default function Checkout() {
                         Back
                       </button>
                       <button className="btn btn-green ck-next" type="submit">
-                        Continue <span className="btn-bubble"><Icon.arrow /></span>
+                        Continue <Arrow />
                       </button>
                     </div>
                   </motion.form>
@@ -403,7 +403,7 @@ export default function Checkout() {
                         Back
                       </button>
                       <button className="btn btn-green ck-next" type="submit">
-                        Continue <span className="btn-bubble"><Icon.arrow /></span>
+                        Continue <Arrow />
                       </button>
                     </div>
                   </motion.form>
@@ -450,7 +450,7 @@ export default function Checkout() {
                         Back
                       </button>
                       <button className="btn btn-green ck-next" type="submit">
-                        Pay {money(totals.total)} <span className="btn-bubble"><Icon.arrow /></span>
+                        Pay {money(totals.total)} <Arrow />
                       </button>
                     </div>
                   </motion.form>

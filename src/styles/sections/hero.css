@@ -307,10 +307,25 @@
 @media (max-width: 560px) {
   /* Below this the coach and members cards are wider than the gap between
      them, so drop the coach beneath rather than letting them collide. */
+  .fc {
+    padding: 10px 14px;
+    border-radius: 18px;
+    gap: 12px;
+  }
   .fc-coach {
-    top: 76px;
-    left: 16px;
-    max-width: min(190px, calc(100% - 32px));
+    top: 84px;
+    left: 12px;
+    max-width: calc(100% - 24px);
+    align-items: center;
+  }
+  /* Four cards and a caption do not fit on a picture this wide: the lower
+     two sat on each other and on the caption. */
+  .fc-time,
+  .fc-focus {
+    display: none;
+  }
+  .hero-overlay > * {
+    max-width: none;
   }
 }
 

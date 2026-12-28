@@ -88,7 +88,7 @@ export const PRODUCTS = [
   },
   {
     id: 'shop-strings',
-    name: 'Stringing Service · 10 pack',
+    name: 'Stringing Service, 10 pack',
     meta: 'Any gut, fitted same day',
     price: 320,
     category: 'Racket',

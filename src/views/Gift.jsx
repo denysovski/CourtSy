@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import PageHeader from '../components/layout/PageHeader'
-import { Icon, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Icon, SmartLink, useSeo } from '../components/ui'
 import { VOUCHERS, GIFT_FACTS } from '../data'
 import { useStore } from '../context/StoreContext'
 import { paths } from '../routes'
@@ -29,7 +29,7 @@ export default function Gift() {
   const buy = () => {
     add({
       id: `gift-${voucher.value}`,
-      name: `Gift card · ${voucher.name}`,
+      name: `Gift card, ${voucher.name}`,
       meta: money(voucher.value),
       price: voucher.value,
       // digital: nothing is posted, so no delivery fee
@@ -88,7 +88,7 @@ export default function Gift() {
               <span>{voucher.covers}</span>
             </div>
             <button type="button" className="btn btn-member gift-cta" onClick={buy}>
-              Add to basket <span className="btn-bubble"><Icon.arrow /></span>
+              Add to basket <Arrow />
             </button>
           </div>
 

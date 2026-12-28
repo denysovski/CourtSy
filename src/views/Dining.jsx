@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Icon, Img, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Icon, Img, SmartLink, useSeo } from '../components/ui'
 import { VENUES, MENU_SECTIONS, DINING_FACTS, DINING_HERO, describe } from '../data'
 import { useStore } from '../context/StoreContext'
 import { paths } from '../routes'
@@ -220,13 +220,13 @@ export default function Dining() {
             <span className="shop-cross-label">On the calendar</span>
             <h3>Members’ events</h3>
             <p>Finals nights, long-table dinners and the summer retreat.</p>
-            <Icon.arrowUR className="shop-cross-go" />
+            <Arrow className="shop-cross-go" />
           </SmartLink>
           <SmartLink className="shop-cross-card" href={paths.shop}>
             <span className="shop-cross-label">Take it home</span>
             <h3>The club shop</h3>
             <p>Kit, gadgets and the clubhouse things people keep asking about.</p>
-            <Icon.arrowUR className="shop-cross-go" />
+            <Arrow className="shop-cross-go" />
           </SmartLink>
         </div>
       </section>

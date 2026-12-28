@@ -239,11 +239,6 @@
   font-weight: 500;
   opacity: 0.6;
 }
-.jn-tier-go {
-  width: 15px;
-  height: 15px;
-  opacity: 0.45;
-}
 .jn-tiers-cta {
   margin-top: clamp(26px, 3vw, 40px);
 }
@@ -338,31 +333,43 @@
   margin-top: 2px;
   color: var(--lime);
 }
+/* On a phone the whole panel sits in the lower half of the picture: small
+   type, one line per point, so the photograph stays a photograph. */
 @media (max-width: 900px) {
   .jn-ask-media {
-    aspect-ratio: 16 / 11;
+    aspect-ratio: 4 / 3;
   }
-}
-.jn-ask-item {
-  padding: clamp(18px, 2.2vw, 26px) 0;
-  border-top: 1px solid var(--line-2);
-}
-.jn-ask-item:last-child {
-  border-bottom: 1px solid var(--line-2);
-}
-.jn-ask dt {
-  font-family: var(--display);
-  font-size: clamp(17px, 1.8vw, 21px);
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  margin-bottom: 8px;
-}
-.jn-ask dd {
-  font-size: 14.5px;
-  font-weight: 500;
-  line-height: 1.6;
-  opacity: 0.75;
-  max-width: 62ch;
+  .jn-ask-media::after {
+    background: linear-gradient(0deg, rgba(8, 8, 9, 0.92) 0%, rgba(8, 8, 9, 0.72) 42%, transparent 66%);
+  }
+  .jn-ask-media-panel {
+    padding: 0 20px 18px;
+    gap: 7px;
+  }
+  .jn-ask-media-label {
+    display: none;
+  }
+  .jn-ask-media-panel strong {
+    max-width: none;
+    font-size: 17px;
+    white-space: nowrap;
+  }
+  .jn-ask-media-panel ul {
+    gap: 3px;
+    margin-top: 0;
+  }
+  .jn-ask-media-panel li {
+    gap: 7px;
+    align-items: center;
+    font-size: 12.5px;
+    line-height: 1.35;
+    white-space: nowrap;
+  }
+  .jn-ask-media-panel li svg {
+    width: 13px;
+    height: 13px;
+    margin-top: 0;
+  }
 }
 
 .jn-next-grid {
@@ -407,13 +414,6 @@
   position: absolute;
   top: clamp(26px, 3vw, 38px);
   right: clamp(26px, 3vw, 38px);
-  width: 17px;
-  height: 17px;
-  color: var(--lime);
-  transition: transform 0.35s var(--ease);
-}
-.jn-next-card:hover .jn-next-go {
-  transform: rotate(45deg);
 }
 
 /* ---------- private tour ---------- */
@@ -1037,16 +1037,12 @@
 @media (prefers-reduced-motion: reduce) {
   .jn-tier,
   .jn-next-card,
-  .jn-next-go,
   .gift-card {
     transition-duration: 0.01ms;
   }
   .jn-tier:hover,
   .jn-next-card:hover,
   .gift-card:hover {
-    transform: none;
-  }
-  .jn-next-card:hover .jn-next-go {
     transform: none;
   }
 }

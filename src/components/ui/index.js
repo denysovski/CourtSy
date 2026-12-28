@@ -1,6 +1,8 @@
 /* Shared UI primitives. Import from '../ui' — never reach into the files
    directly, so pieces can move without touching every call site. */
 export { Icon } from './Icon'
+export { default as Arrow } from './Arrow'
+export { default as Faq } from './Faq'
 export { Reveal, Stagger, Pop, Depth, upItem, stagger, popItem } from './motion'
 export { default as CountUp } from './CountUp'
 export { default as Img } from './Img'

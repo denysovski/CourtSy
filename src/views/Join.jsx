@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Icon, Img, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Faq, Icon, Img, SmartLink, useSeo } from '../components/ui'
 import {
   TIERS,
   JOIN_STEPS,
@@ -181,14 +181,14 @@ export default function Join() {
                   <span className="jn-tier-price">
                     {money(t.price)} <span>{t.cadence}</span>
                   </span>
-                  <Icon.arrowUR className="jn-tier-go" />
+                  <Arrow className="jn-tier-go" />
                 </span>
               </SmartLink>
             ))}
           </div>
           <div className="jn-tiers-cta">
             <SmartLink href={paths.memberships} className="btn btn-member">
-              View more information <span className="btn-bubble"><Icon.arrow /></span>
+              View more information <Arrow />
             </SmartLink>
           </div>
         </div>
@@ -231,21 +231,7 @@ export default function Join() {
             </motion.figure>
           </div>
 
-          <dl className="jn-ask">
-            {JOIN_ANSWERS.map((item, i) => (
-              <motion.div
-                className="jn-ask-item"
-                key={item.q}
-                initial={{ opacity: 0, y: 14 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: '-40px' }}
-                transition={{ duration: 0.4, ease, delay: Math.min(i * 0.06, 0.3) }}
-              >
-                <dt>{item.q}</dt>
-                <dd>{item.a}</dd>
-              </motion.div>
-            ))}
-          </dl>
+          <Faq items={JOIN_ANSWERS} />
         </div>
       </section>
 
@@ -256,19 +242,19 @@ export default function Join() {
             <span className="jn-next-label">Not sure yet</span>
             <h3>Book a private tour</h3>
             <p>An hour on foot with someone who works here. Nothing to sign.</p>
-            <Icon.arrowUR className="jn-next-go" />
+            <Arrow className="jn-next-go" />
           </SmartLink>
           <SmartLink className="jn-next-card" href={paths.students}>
             <span className="jn-next-label">Studying</span>
             <h3>Student membership</h3>
             <p>A reduced rate, agreed in person, for anyone with a student card.</p>
-            <Icon.arrowUR className="jn-next-go" />
+            <Arrow className="jn-next-go" />
           </SmartLink>
           <SmartLink className="jn-next-card" href={paths.gift}>
             <span className="jn-next-label">For someone else</span>
             <h3>Gift a day pass</h3>
             <p>Vouchers from $50, spendable on anything at the club.</p>
-            <Icon.arrowUR className="jn-next-go" />
+            <Arrow className="jn-next-go" />
           </SmartLink>
         </div>
       </section>

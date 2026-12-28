@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Reveal, Icon, Img, SmartLink, CountUp } from '../ui'
+import { Arrow, Reveal, Icon, Img, SmartLink, CountUp } from '../ui'
 import { ELEVATE, STATS, describe } from '../../data'
 
 export default function Elevate() {
@@ -29,7 +29,7 @@ export default function Elevate() {
               <SmartLink href={e.href} className="ecell-img">
                 <Img src={e.img} alt={describe(e.img)} sizes="(max-width: 900px) 100vw, 33vw" />
                 <span className="ecell-tag">{e.label}</span>
-                <span className="ecell-go"><Icon.arrowUR /></span>
+                <Arrow className="ecell-go" />
               </SmartLink>
               <div className="ecell-body">
                 <h3>{e.title}</h3>
@@ -44,7 +44,7 @@ export default function Elevate() {
               <SmartLink href={e.href} className="ecell-link">
                 Learn more
                 <span className="sr-only"> about {e.title.toLowerCase()}</span>{' '}
-                <Icon.arrow className="arrow" />
+                <Arrow />
               </SmartLink>
 
               {['left', 'right'].map((side) => (
@@ -54,7 +54,7 @@ export default function Elevate() {
                     {e.menu.links.map((l) => (
                       <li key={l.label}>
                         <SmartLink href={l.href}>
-                          {l.label} <Icon.arrowUR />
+                          {l.label} <Arrow />
                         </SmartLink>
                       </li>
                     ))}

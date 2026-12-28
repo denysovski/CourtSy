@@ -10,7 +10,7 @@ const freshStore = async () => {
 }
 
 const TIER = { id: 'tier-resident', name: 'Resident', meta: 'per month', price: 190 }
-const SESSION = { id: 'court-lawns-60', name: 'The Lawns · 60 min', meta: 'hire', price: 38, shipped: false }
+const SESSION = { id: 'court-lawns-60', name: 'The Lawns, 60 min', meta: 'hire', price: 38, shipped: false }
 
 beforeEach(() => {
   window.localStorage.clear()

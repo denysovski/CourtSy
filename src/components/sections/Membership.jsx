@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Icon, Img, MotionLink, Reveal, SmartLink, Stagger, upItem } from '../ui'
+import { Arrow, Icon, Img, MotionLink, Reveal, SmartLink, Stagger, upItem } from '../ui'
 import { MEMBERSHIP, MEMBERSHIP_FIELDS, describe } from '../../data'
 import { useStore } from '../../context/StoreContext'
 import { paths } from '../../routes'
@@ -46,7 +46,7 @@ export default function Membership() {
                   openCart()
                 }}
               >
-                Become a member <span className="btn-bubble"><Icon.arrow /></span>
+                Become a member <Arrow />
               </button>
               <SmartLink href={paths.membership(m.slug)} className="btn btn-outline-lime">
                 Learn more
@@ -79,8 +79,8 @@ export default function Membership() {
                   viewport={{ once: true, margin: '-30px' }}
                   transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1], delay: i * 0.08 }}
                 >
-                  <Img src={f.img} alt={describe(f.img)} sizes="(max-width: 700px) 33vw, 220px" />
-                  <span className="mb-field-go"><Icon.arrowUR /></span>
+                  <Img src={f.img} alt={describe(f.img)} sizes="(max-width: 760px) 50vw, 220px" />
+                  <Arrow className="mb-field-go" />
                   <span className="mb-field-label">{f.label}</span>
                 </MotionLink>
               ))}

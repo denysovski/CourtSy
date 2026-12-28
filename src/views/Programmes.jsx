@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
 import PageHeader from '../components/layout/PageHeader'
-import { CoachSocials, Icon, Img, SmartLink, useSeo } from '../components/ui'
+import { Arrow, CoachSocials, Icon, Img, SmartLink, useSeo } from '../components/ui'
 import { PROGRAMMES, DISCIPLINES, COACHES_BY_JOINED } from '../data'
 import { useStore } from '../context/StoreContext'
 import { monthLabel } from '../lib/format'
@@ -109,7 +109,7 @@ export default function Programmes() {
                   <span className="prg-row-price">
                     {money(p.price)} <span>/ mo</span>
                   </span>
-                  <span className="prg-row-go"><Icon.arrowUR /></span>
+                  <Arrow className="prg-row-go" />
                   <span className="prg-row-img" aria-hidden="true">
                     <Img src={p.img} alt="" sizes="260px" />
                   </span>
@@ -196,7 +196,7 @@ export default function Programmes() {
                 Book a private tour
               </SmartLink>
               <SmartLink href={paths.memberships} className="btn btn-light">
-                See the tiers <Icon.arrow />
+                See the tiers <Arrow />
               </SmartLink>
             </div>
           </div>

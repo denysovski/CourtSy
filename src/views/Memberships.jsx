@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
 import PageHeader from '../components/layout/PageHeader'
-import { Icon, Img, SelectMenu, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Icon, Img, SelectMenu, SmartLink, useSeo } from '../components/ui'
 import { TIERS, describe } from '../data'
 import { useStore } from '../context/StoreContext'
 import { TAX_RATE } from '../lib/store'
@@ -142,7 +142,7 @@ export default function Memberships() {
 
                   <div className="tier-actions">
                     <button type="button" className="btn btn-member" onClick={() => join(tier)}>
-                      Add to basket <span className="btn-bubble"><Icon.arrow /></span>
+                      Add to basket <Arrow />
                     </button>
                     <SmartLink href={paths.membership(tier.slug)} className="btn btn-light">
                       Details

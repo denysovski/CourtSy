@@ -86,7 +86,7 @@ test.describe('gift cards', () => {
 
     await page.getByRole('button', { name: /add to basket/i }).click()
     const drawer = page.getByRole('dialog', { name: 'Your cart' })
-    await expect(drawer).toContainText('Gift card · A season')
+    await expect(drawer).toContainText('Gift card, A season')
 
     // a voucher is digital, so no delivery is charged
     await expect(drawer).toContainText('$500.00')
@@ -113,4 +113,26 @@ test.describe('the Join menu', () => {
     await page.locator('.nav-item', { hasText: 'Courts' }).hover()
     await expect(page.locator('.mega-hint')).toHaveText('The most popular')
   })
+})
+
+test('the questions open and close', async ({ page }) => {
+  await page.goto('/join')
+  const question = page.getByRole('button', { name: 'Is there a joining fee?' })
+  const answer = page.getByText(/Every tier is the price you see/)
+
+  await expect(answer).toBeHidden()
+  await question.click()
+  await expect(question).toHaveAttribute('aria-expanded', 'true')
+  await expect(answer).toBeVisible()
+  await question.click()
+  await expect(answer).toBeHidden()
+})
+
+test('no page can be dragged sideways on a phone', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 780 })
+  for (const path of ['/', '/join', '/courts', '/courts/centre-court', '/programmes', '/programmes/tennis-performance', '/events', '/shop']) {
+    await page.goto(path)
+    await expect(page.locator('h1')).toBeVisible()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(360)
+  }
 })

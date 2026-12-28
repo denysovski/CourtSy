@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import PageHeader from '../components/layout/PageHeader'
-import { Icon, Img, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Icon, Img, SmartLink, useSeo } from '../components/ui'
 import { PRODUCTS, SHOP_CATEGORIES, describe } from '../data'
 import { useStore } from '../context/StoreContext'
 import { paths } from '../routes'
@@ -118,7 +118,7 @@ export default function Shop() {
                       onClick={() => buy(p)}
                     >
                       {inBasket(p.id) ? 'Add another' : 'Add to basket'}
-                      <span className="btn-bubble"><Icon.plus /></span>
+                      <span className="arr" aria-hidden="true"><Icon.plus /></span>
                     </button>
                   </div>
                 </motion.article>
@@ -159,13 +159,13 @@ export default function Shop() {
             <span className="shop-cross-label">Also at the clubhouse</span>
             <h3>The kitchen</h3>
             <p>Three rooms, one kitchen, and a bill that goes to your member account.</p>
-            <Icon.arrowUR className="shop-cross-go" />
+            <Arrow className="shop-cross-go" />
           </SmartLink>
           <SmartLink className="shop-cross-card" href={paths.programmes}>
             <span className="shop-cross-label">Put it to use</span>
             <h3>Training programmes</h3>
             <p>Nine coached blocks, from the junior academy to the match-play ladder.</p>
-            <Icon.arrowUR className="shop-cross-go" />
+            <Arrow className="shop-cross-go" />
           </SmartLink>
         </div>
       </section>

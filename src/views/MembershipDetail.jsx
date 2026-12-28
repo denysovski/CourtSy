@@ -1,6 +1,6 @@
 import { useParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { Icon, Img, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Icon, Img, SmartLink, useSeo } from '../components/ui'
 import { TIERS, tierBySlug, TESTIMONIALS, describe } from '../data'
 import { useStore } from '../context/StoreContext'
 import { paths } from '../routes'
@@ -108,7 +108,7 @@ export default function MembershipDetail() {
           </div>
           <div className="member-buy-actions">
             <button type="button" className="btn btn-member member-cta" onClick={join}>
-              Add to basket <span className="btn-bubble"><Icon.arrow /></span>
+              Add to basket <Arrow />
             </button>
             <SmartLink href={paths.checkout} className="btn btn-light">
               Go to checkout
@@ -256,7 +256,7 @@ export default function MembershipDetail() {
                   <span className="member-other-price">
                     {money(o.price)} <span>{o.cadence}</span>
                   </span>
-                  <Icon.arrowUR className="member-other-go" />
+                  <Arrow className="member-other-go" />
                 </span>
               </SmartLink>
             ))}

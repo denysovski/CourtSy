@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import PageHeader from '../components/layout/PageHeader'
 import Field from '../components/commerce/Field'
-import { Icon, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Icon, SmartLink, useSeo } from '../components/ui'
 import { TOURS, TOUR_STEPS } from '../data'
 import { useStore } from '../context/StoreContext'
 import { formatDate } from '../lib/format'
@@ -188,7 +188,7 @@ export default function PrivateTour() {
                         disabled={full}
                       >
                         {open ? 'Close' : 'Enroll'}
-                        <span className="btn-bubble"><Icon.arrow /></span>
+                        <Arrow />
                       </button>
                     )}
                   </div>

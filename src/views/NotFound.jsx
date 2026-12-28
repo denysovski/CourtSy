@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import PageHeader from '../components/layout/PageHeader'
-import { Icon, SmartLink, useSeo } from '../components/ui'
+import { Arrow, SmartLink, useSeo } from '../components/ui'
 import { paths } from '../routes'
 
 /* The catch-all route, and the fallback a detail view renders when its slug
@@ -27,7 +27,7 @@ export default function NotFound({ what = 'page' }) {
       <section className="pg-section section">
         <div className="shell ck-empty">
           <SmartLink href={paths.home} className="btn btn-member">
-            Back to the homepage <span className="btn-bubble"><Icon.arrow /></span>
+            Back to the homepage <Arrow />
           </SmartLink>
           <SmartLink href={paths.memberships} className="btn btn-light">
             Memberships

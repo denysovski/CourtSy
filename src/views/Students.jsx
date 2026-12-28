@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Icon, Img, SmartLink, useSeo } from '../components/ui'
+import { Arrow, Icon, Img, SmartLink, useSeo } from '../components/ui'
 import { STUDENT, STUDENT_IMG, describe } from '../data'
 import { useStore } from '../context/StoreContext'
 import { paths } from '../routes'
@@ -57,7 +57,7 @@ export default function Students() {
             </div>
 
             <SmartLink href={paths.tour} className="btn btn-member st-cta">
-              Arrange the conversation <span className="btn-bubble"><Icon.arrow /></span>
+              Arrange the conversation <Arrow />
             </SmartLink>
             <span className="st-note">
               No card needed today. The rate starts the day it is agreed.
@@ -147,7 +147,7 @@ export default function Students() {
             </p>
             <div className="st-end-actions">
               <SmartLink href={paths.tour} className="btn btn-member">
-                See tour dates <span className="btn-bubble"><Icon.arrow /></span>
+                See tour dates <Arrow />
               </SmartLink>
               <SmartLink href={paths.memberships} className="btn btn-light">
                 Compare full tiers

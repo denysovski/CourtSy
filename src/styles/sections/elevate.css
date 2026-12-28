@@ -119,10 +119,6 @@
   color: var(--green);
   padding-left: 18px;
 }
-.ecell-fly li svg {
-  width: 15px;
-  height: 15px;
-}
 /* Which side appears, per card position. One panel each: the first opens
    right because there is nothing to its left, the last opens left for the
    same reason, and the middle card opens left too — it was showing both at
@@ -181,18 +177,6 @@
   position: absolute;
   right: 12px;
   top: 12px;
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: var(--ink);
-  color: #fff;
-  transition: background 0.3s, transform 0.3s var(--ease);
-}
-.ecell:hover .ecell-go {
-  background: var(--green);
-  transform: rotate(45deg);
 }
 .ecell-body {
   flex: 1;
@@ -225,14 +209,8 @@
   transform-origin: left center;
   transition: transform 0.35s var(--ease), color 0.3s;
 }
-.ecell-link .arrow {
-  transition: transform 0.35s var(--ease);
-}
 .ecell:hover .ecell-link {
   transform: scale(1.08);
-}
-.ecell:hover .ecell-link .arrow {
-  transform: translateX(5px);
 }
 .elevate-stats {
   display: grid;

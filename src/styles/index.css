@@ -324,20 +324,6 @@ main[id],
 .btn-member:active {
   transform: none;
 }
-.btn-bubble {
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: var(--lime);
-  color: var(--ink);
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  transition: background 0.3s;
-}
-.btn-member:hover .btn-bubble {
-  background: var(--green-bright);
-}
 
 /* solid green pill, white text (About us) */
 .btn-greenfill {
@@ -421,12 +407,6 @@ main[id],
 }
 .btn-ghost:hover {
   background: rgba(255, 255, 255, 0.16);
-}
-.btn .arrow {
-  transition: transform 0.4s var(--ease);
-}
-.btn:hover .arrow {
-  transform: translateX(4px);
 }
 
 /* round icon button */

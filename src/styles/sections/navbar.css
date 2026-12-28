@@ -65,12 +65,6 @@
 .nav-item.on .nav-link {
   background: var(--bone);
 }
-.nav-chev {
-  transition: transform 0.3s var(--ease);
-}
-.nav-item.on .nav-chev {
-  transform: rotate(180deg);
-}
 .nav-right {
   display: flex;
   align-items: center;
@@ -143,14 +137,6 @@
   position: absolute;
   top: 18px;
   right: 18px;
-  color: #fff;
-  opacity: 0;
-  transform: translateY(-4px);
-  transition: all 0.25s var(--ease);
-}
-.mega-court:hover .mega-court-go {
-  opacity: 1;
-  transform: translateY(0);
 }
 .mega-rows {
   display: grid;
@@ -273,12 +259,6 @@
   position: absolute;
   top: 18px;
   right: 18px;
-  color: #fff;
-  opacity: 0;
-  transition: opacity 0.25s;
-}
-.mega-jcard:hover .mega-jcard-go {
-  opacity: 1;
 }
 .mega-join-side {
   display: flex;
@@ -312,15 +292,6 @@
   font-size: 13px;
   font-weight: 500;
   opacity: 1;
-}
-.mega-row-go {
-  opacity: 0;
-  transform: translateX(-6px);
-  transition: all 0.25s var(--ease);
-}
-.mega-row:hover .mega-row-go {
-  opacity: 1;
-  transform: translateX(0);
 }
 
 /* burger */
